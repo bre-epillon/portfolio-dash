@@ -1,0 +1,46 @@
+# ------------------------------------------------------------------------------
+# Personal Financial Data (CRITICAL)
+# ------------------------------------------------------------------------------
+# Ignore all Excel and CSV files to prevent uploading your real financial data
+*.xlsx
+*.xlsm
+*.csv
+
+# Explicitly ignoring the main data file just to be safe
+portfolio_data.xlsx
+
+# (Optional) Allow a template or dummy data file to be tracked so others can see the format
+# !portfolio_data_template.xlsx 
+
+# ------------------------------------------------------------------------------
+# Python Environments & Cache
+# ------------------------------------------------------------------------------
+# Byte-compiled / optimized / DLL files
+*/__pycache__/*
+*.py[cod]
+*$py.class
+
+# Virtual Environments
+venv/
+.venv/
+env/
+.env
+
+# ------------------------------------------------------------------------------
+# IDEs & Editor configurations
+# ------------------------------------------------------------------------------
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ------------------------------------------------------------------------------
+# OS Specific
+# ------------------------------------------------------------------------------
+.DS_Store
+Thumbs.db
+
+# ------------------------------------------------------------------------------
+# Dash / Plotly / Jupyter (in case you test data in notebooks)
+# ------------------------------------------------------------------------------
+.ipynb_checkpoints/
